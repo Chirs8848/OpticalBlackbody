@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Product Showcase | 产品展示 - 天津中微自动化科技有限公司</title>
+    <link href="https://fonts.googleapis.com/css?family=Lato:400" rel="stylesheet" />
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="fontawesome/css/all.min.css" rel="stylesheet" />
+    <link href="css/magnific-popup.min.css" rel="stylesheet" />
+    <link href="slick/slick.css" rel='stylesheet' />
+    <link href="slick/slick-theme.css" rel='stylesheet' />
+    <link href="css/templatemo-real-dynamic.css" rel="stylesheet" />
+    <style>
+        /* 多语言切换按钮样式 */
+        .lang-switch{
+            position:fixed;
+            top:20px;
+            right:20px;
+            z-index:9999;
+            display:flex;
+            gap:10px;
+            background:rgba(0,0,0,0.6);
+            padding:6px 12px;
+            border-radius:30px;
+        }
+        .lang-btn{
+            padding:4px 10px;
+            border:none;
+            background:transparent;
+            color:#fff;
+            cursor:pointer;
+            font-size:14px;
+            border-radius:20px;
+            transition:all 0.3s;
+        }
+        .lang-btn.active{
+            background:#fff;
+            color:#000;
+        }
+        /* 基础文字样式 & 多语言切换基础控制 */
+        .text-en, .text-cn{
+            line-height:1.8;
+        }
+        .text-cn{
+            display: none;
+        }
+        /* 企业名称字号优化 */
+        .tm-site-name {
+            font-size:28px !important;
+        }
+        .tm-site-name .text-cn {
+            font-size:32px !important;
+            display:block;
+            margin-top:8px;
+        }
+        /* 响应式适配 */
+        @media(max-width:768px){
+            .lang-switch{
+                top:10px;
+                right:10px;
+                padding:4px 8px;
+            }
+            .lang-btn{
+                font-size:12px;
+            }
+        }
+    </style>
+<!--
+
+TemplateMo 547 Real Dynamic
+
+https://templatemo.com/tm-547-real-dynamic
+
+-->
+</head>
+
+<body>
+    <!-- 多语言切换按钮 -->
+    <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="cn">中</button>
+    </div>
+
+    <div class="tm-container">
+        <div class="tm-site-header"></div> <!-- tm-site-header -->
+        <div class="tm-site-header-overlay">
+            <div class="tm-header-stripe ml-auto"></div>
+            <div class="tm-header-stripe tm-header-stripe-short ml-auto"></div>
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-4 tm-site-header-left">
+                        <h1 class="text-uppercase tm-site-name" style="font-size: 37px;">
+                            <span class="text-en">Tianjin Zhongwei Automation Technology Co., Ltd.</span>
+                            <span class="text-cn">天津中微自动化科技有限公司</span>
+                        </h1>
+                        <p class="text-white mb-0 tm-site-desc" style="font-size: 30px;">
+                            <span class="text-en">Professional Provider of High-Precision Blackbody Radiation Sources</span>
+                            <span class="text-cn">高精度黑体辐射源专业提供商</span>
+                        </p>
+                    </div>
+                    <div class="col-lg-8 tm-site-header-right">
+                        <!--Navbar-->
+                        <nav class="navbar navbar-expand-lg">
+
+                            <!-- Collapse button -->
+                            <button class="navbar-toggler toggler-example" type="button" data-toggle="collapse"
+                                data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                                aria-label="Toggle navigation"><span class="dark-blue-text"><i class="fas fa-bars text-white"></i></span></button>
+
+                            <!-- Collapsible content -->
+                            <div class="collapse navbar-collapse tm-nav" id="navbarNav">
+                                <!-- Links -->
+                                <ul class="navbar-nav ml-auto">
+                                    <li class="nav-item">
+                                        <a class="nav-link tm-nav-link" href="index.html">
+                                            <span class="text-en">Home</span>
+                                            <span class="text-cn">首页</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link tm-nav-link" href="about.html">
+                                            <span class="text-en">About Us</span>
+                                            <span class="text-cn">关于我们</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item active">
+                                        <a class="nav-link tm-nav-link" href="#">
+                                            <span class="text-en">Product Showcase</span>
+                                            <span class="text-cn">产品展示</span>
+                                            <span class="sr-only">(current)</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link tm-nav-link" href="contact.html">
+                                            <span class="text-en">Contact Us</span>
+                                            <span class="text-cn">联系我们</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                                <!-- Links -->
+                            </div>
+                            <!-- Collapsible content -->
+                        </nav>
+                        <!--/.Navbar-->
+                    </div> <!-- col -->
+                </div> <!-- row -->
+            </div> <!-- container fluid -->
+        </div> <!-- tm-site-header-overlay -->
+        <div class="tm-header-stripe w-100"></div>
+    </div>
+    <div class="tm-container">
+        <div class="parallax-window" data-parallax="scroll" data-image-src="img/real-dynamic-banner-03.jpg"></div>
+    </div>
+
+    <div class="tm-container bg-white">
+        <div class="tm-header-stripe w-100"></div>
+        <div class="container-fluid">
+            <div class="row tm-mb-1">
+                <div class="col-12">
+                    <h2 class="tm-text-primary text-center tm-my-1 tm-mb-5 tm-intro-text">
+                        <span class="text-en">Product Gallery</span>
+                        <span class="text-cn">产品图片展示</span>
+                    </h2>
+                </div>
+                <div class="col-12 tm-page-cols-container">
+                    <div class="tm-page-col-left">
+                        <ul class="tabs clearfix filters-button-group">
+                            <li>
+                                <a href="#" class="active tm-category-link" data-filter=".category-1">
+                                    <div class="tm-thumbnails">
+                                        <img src="img/gallery/gallery-item-01.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                        <img src="img/gallery/gallery-item-02.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                        <img src="img/gallery/gallery-item-03.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                        <img src="img/gallery/gallery-item-09.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                    </div>
+                                    <span class="tm-category-label">
+                                        <span class="text-en">Product Category 1</span>
+                                        <span class="text-cn">黑体辐射源</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="tm-category-link" data-filter=".category-2">
+                                    <div class="tm-thumbnails">
+                                        <img src="img/gallery/gallery-item-10.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                        <img src="img/gallery/gallery-item-11.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                        <img src="img/gallery/gallery-item-12.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                        <img src="img/gallery/gallery-item-13.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                    </div>
+                                    <span class="tm-category-label">
+                                        <span class="text-en">Product Category 2</span> 
+                                        <span class="text-cn">光学机构运动控制器</span>
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="tm-category-link" data-filter=".category-3">
+                                    <div class="tm-thumbnails">
+                                        <img src="img/gallery/gallery-item-16.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                        <img src="img/gallery/gallery-item-16.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                        <img src="img/gallery/gallery-item-16.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                        <img src="img/gallery/gallery-item-16.jpg" alt="Thumbnail" class="tm-thumbnail">
+                                    </div>
+                                    <span class="tm-category-label">
+                                        <span class="text-en">Product Category 3</span>
+                                        <span class="text-cn">双向恒温台</span>
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tm-page-col-right">
+                        <div class="tm-gallery" id="tmGallery">
+                            <div class="tm-gallery-item category-1">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-01.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>01</span></span>
+                                            <span class="text-cn">产品 <span>一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-01.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-1">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-02.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>02</span></span>
+                                            <span class="text-cn">产品 <span>二</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-02.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-1">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-03.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>03</span></span>
+                                            <span class="text-cn">产品 <span>三</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-03.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-1">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-04.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>04</span></span>
+                                            <span class="text-cn">产品 <span>四</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-04.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-1">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-05.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>05</span></span>
+                                            <span class="text-cn">产品 <span>五</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-05.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-1">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-06.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>06</span></span>
+                                            <span class="text-cn">产品 <span>六</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-06.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-1">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-07.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>07</span></span>
+                                            <span class="text-cn">产品 <span>七</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-07.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-1">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-08.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>08</span></span>
+                                            <span class="text-cn">产品 <span>八</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-08.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-1">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-09.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>09</span></span>
+                                            <span class="text-cn">产品 <span>九</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-09.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-2">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-10.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>10</span></span>
+                                            <span class="text-cn">产品 <span>十</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-10.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-2">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-11.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-2">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-12.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>12</span></span>
+                                            <span class="text-cn">产品 <span>十二</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-12.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-2">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-13.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-2">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-14.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-2">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-15.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-3">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-16.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-6">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-17.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-6">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-18.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-6">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-19.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-6">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-20.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                            <div class="tm-gallery-item category-6">
+                                <figure class="effect-bubba">
+                                    <img src="img/gallery/gallery-item-21.jpg" alt="Gallery item" class="img-fluid" />
+                                    <figcaption>
+                                        <h2>
+                                            <span class="text-en">Product <span>11</span></span>
+                                            <span class="text-cn">产品 <span>十一</span></span>
+                                        </h2>
+                                        <p>
+                                            <span class="text-en">High-Precision Blackbody Radiation Source</span>
+                                            <span class="text-cn">高精度黑体辐射源产品展示</span>
+                                        </p>
+                                        <a href="img/gallery/gallery-item-11.jpg">
+                                            <span class="text-en">View Details</span>
+                                            <span class="text-cn">查看详情</span>
+                                        </a>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="tm-mb-2">
+                <h2 class="text-center tm-text-primary tm-h2-big tm-mb-6">
+                    <span class="text-en">Client Testimonials</span>
+                    <span class="text-cn">客户评价</span>
+                </h2>
+                <!-- Carousel -->
+                <div class="col-lg-6 mx-auto tm-mb-4">
+                    <div class="tm-carousel">
+                        <div class="text-center">
+                            <h3 class="tm-mb-4 tm-text-dark-gray">
+                                <span class="text-en">Stable and Reliable Product Quality</span>
+                                <span class="text-cn">产品质量稳定可靠</span>
+                            </h3>
+                            <p class="tm-mb-4">
+                                <span class="text-en">The blackbody radiation source products provided by your company feature high precision and excellent stability, with prompt after-sales service response. They effectively meet our testing requirements and are truly trustworthy.</span>
+                                <span class="text-cn">贵公司提供的黑体辐射源产品精度高、稳定性好，售后服务响应及时，有效解决了我们的检测需求，值得信赖。</span>
+                            </p>
+                            <div class="rating">
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="tm-mb-4 tm-text-dark-gray">
+                                <span class="text-en">Professional and Efficient Service</span>
+                                <span class="text-cn">服务专业高效</span>
+                            </h3>
+                            <p class="tm-mb-4">
+                                <span class="text-en">Your technical team demonstrates strong professional capabilities, providing comprehensive solutions for our customized requirements with short delivery cycles. It has been a very pleasant cooperation.</span>
+                                <span class="text-cn">技术团队专业能力强，针对我们的定制需求提供了完善的解决方案，交付周期短，合作非常愉快。</span>
+                            </p>
+                            <div class="rating">
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="tm-mb-4 tm-text-dark-gray">
+                                <span class="text-en">Outstanding Cost-Effectiveness</span>
+                                <span class="text-cn">性价比优势明显</span>
+                            </h3>
+                            <p class="tm-mb-4">
+                                <span class="text-en">After comparing multiple suppliers, we selected your company's products. While ensuring high precision, they offer more competitive pricing, resulting in excellent cost-effectiveness for long-term cooperation.</span>
+                                <span class="text-cn">对比多家供应商后选择了贵公司的产品，在保证高精度的同时，价格更具竞争力，长期合作性价比很高。</span>
+                            </p>
+                            <div class="rating">
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="tm-mb-4 tm-text-dark-gray">
+                                <span class="text-en">Strong Technological Innovation Capability</span>
+                                <span class="text-cn">技术创新能力强</span>
+                            </h3>
+                            <p class="tm-mb-4">
+                                <span class="text-en">Your products feature rapid iteration and updates, keeping pace with industry technological trends and providing strong technical support for the upgrade of our testing equipment.</span>
+                                <span class="text-cn">产品迭代更新快，紧跟行业技术发展趋势，为我们的检测设备升级提供了有力的技术支持。</span>
+                            </p>
+                            <div class="rating">
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <h3 class="tm-mb-4 tm-text-dark-gray">
+                                <span class="text-en">Comprehensive After-Sales Support</span>
+                                <span class="text-cn">售后保障完善</span>
+                            </h3>
+                            <p class="tm-mb-4">
+                                <span class="text-en">Your products come with a long warranty period and prompt after-sales response, with regular maintenance follow-ups that give us peace of mind in usage. You are a high-quality supplier worthy of long-term cooperation.</span>
+                                <span class="text-cn">产品质保期长，售后响应及时，定期的维护回访让我们使用更放心，是值得长期合作的优质供应商。</span>
+                            </p>
+                            <div class="rating">
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                                <span class="star fas fa-star checked"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row tm-mb-7">
+                <div class="col-lg-3 col-sm-6 mb-lg-0 mb-5">
+                    <h3 class="tm-text-primary tm-mb-4">
+                        <span class="text-en">Related Resources</span>
+                        <span class="text-cn">相关资讯</span>
+                    </h3>
+                    <nav class="tm-nav-secondary">
+                        <ul>
+                            <li><a href="#">
+                                <span class="text-en">Blackbody Radiation Source Technology News</span>
+                                <span class="text-cn">黑体辐射源技术资讯</span>
+                            </a></li>
+                            <li><a href="#">
+                                <span class="text-en">Industry Application Cases</span>
+                                <span class="text-cn">行业应用案例</span>
+                            </a></li>
+                            <li><a href="#">
+                                <span class="text-en">Product Technical Specifications</span>
+                                <span class="text-cn">产品技术参数</span>
+                            </a></li>
+                            <li><a href="#">
+                                <span class="text-en">Frequently Asked Questions (FAQs)</span>
+                                <span class="text-cn">常见问题解答</span>
+                            </a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-lg-0 mb-5">
+                    <h3 class="tm-text-primary tm-mb-4">
+                        <span class="text-en">Company Pages</span>
+                        <span class="text-cn">公司页面</span>
+                    </h3>
+                    <nav class="tm-nav-secondary">
+                        <ul>
+                            <li><a href="#">
+                                <span class="text-en">Company Background</span>
+                                <span class="text-cn">公司背景</span>
+                            </a></li>
+                            <li><a href="#">
+                                <span class="text-en">Corporate Mission</span>
+                                <span class="text-cn">企业使命</span>
+                            </a></li>
+                            <li><a href="#">
+                                <span class="text-en">Product Quotation</span>
+                                <span class="text-cn">产品报价</span>
+                            </a></li>
+                            <li><a href="#">
+                                <span class="text-en">Product Features</span>
+                                <span class="text-cn">产品特点</span>
+                            </a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-lg-0 mb-5">
+                    <h3 class="tm-text-primary tm-mb-4">
+                        <span class="text-en">Main Navigation</span>
+                        <span class="text-cn">主导航</span>
+                    </h3>
+                    <nav class="tm-nav-secondary">
+                        <ul>
+                            <li><a href="index.html">
+                                <span class="text-en">Home</span>
+                                <span class="text-cn">首页</span>
+                            </a></li>
+                            <li><a href="about.html">
+                                <span class="text-en">About Us</span>
+                                <span class="text-cn">关于我们</span>
+                            </a></li>
+                            <li><a href="#">
+                                <span class="text-en">Product Showcase</span>
+                                <span class="text-cn">产品展示</span>
+                            </a></li>
+                            <li><a href="contact.html">
+                                <span class="text-en">Contact Us</span>
+                                <span class="text-cn">联系我们</span>
+                            </a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3 col-sm-6 mb-lg-0 mb-5">
+                    <h3 class="tm-text-primary tm-mb-4">
+                        <span class="text-en">About Tianjin Zhongwei Automation</span>
+                        <span class="text-cn">关于天津中微自动化</span>
+                    </h3>
+                    <p class="tm-mb-4">
+                        <span class="text-en">As a high-tech enterprise specializing in the R&D, production and sales of blackbody radiation sources, we provide high-precision, high-stability products and solutions for various industries worldwide.</span>
+                        <span class="text-cn">专业从事黑体辐射源研发、生产、销售的高新技术企业，为各行业提供高精度、高稳定性的产品和解决方案。</span>
+                    </p>
+                    <div>
+                        <a href="https://youtube.com" class="tm-social-link"><i class="fab fa-youtube tm-social-icon"></i></a>
+                        <a href="https://facebook.com" class="tm-social-link"><i class="fab fa-facebook tm-social-icon"></i></a>
+                        <a href="https://twitter.com" class="tm-social-link"><i class="fab fa-twitter tm-social-icon"></i></a>
+                        <a href="https://instagram.com" class="tm-social-link"><i class="fab fa-instagram tm-social-icon"></i></a>
+                    </div>
+                </div>
+            </div>
+            <footer class="row">
+                <p class="mb-0 w-100 text-center col-12">
+                    <span class="text-en">© 2025 Tianjin Zhongwei Automation Technology Co., Ltd. All rights reserved.</span>
+                    <span class="text-cn">© 2025 天津中微自动化科技有限公司 版权所有</span>
+                </p>
+            </footer>
+        </div> <!-- container-fluid -->
+    </div> <!-- tm-container -->
+
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/parallax.min.js"></script>
+    <script src="js/imagesloaded.pkgd.min.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="slick/slick.min.js"></script>
+    <script src="js/tooplate-script.js"></script>
+    <script>        
+        $(document).ready(function () {
+            /* 多语言切换逻辑 */
+            $('.lang-btn').click(function(){
+                var lang = $(this).data('lang');
+                $('.lang-btn').removeClass('active'); 
+                $(this).addClass('active');
+                if(lang === 'en'){ 
+                    $('.text-en').show(); 
+                    $('.text-cn').hide(); 
+                    localStorage.lang='en'; 
+                } else{ 
+                    $('.text-cn').show(); 
+                    $('.text-en').hide(); 
+                    localStorage.lang='cn'; 
+                }
+            });
+            // 页面加载时读取本地存储的语言设置
+            if(localStorage.lang){
+                $('.lang-btn[data-lang="'+localStorage.lang+'"]').trigger('click');
+            } else {
+                // 默认显示英文
+                $('.text-en').show();
+                $('.text-cn').hide();
+            }
+
+            /* Isotope Gallery */            
+            var $gallery = $(".tm-gallery").isotope({
+                itemSelector: ".tm-gallery-item",
+                filter: '.category-1'
+                // layoutMode: "fitRows"
+            });
+            // layout Isotope after each image loads
+            $gallery.imagesLoaded().progress(function () {
+                $gallery.isotope("layout");
+            });
+
+            $(".filters-button-group").on("click", "a", function () {
+                var filterValue = $(this).attr("data-filter");
+                $gallery.isotope({ filter: filterValue });
+            });
+
+            /* Categories */
+            $(".tabgroup > div").hide();
+            $(".tabgroup > div:first-of-type").show();
+            $(".tabs a").click(function (e) {
+                e.preventDefault();
+                var $this = $(this),
+                    tabgroup = "#" + $this.parents(".tabs").data("tabgroup"),
+                    others = $this
+                        .closest("li")
+                        .siblings()
+                        .children("a"),
+                    target = $this.attr("href");
+                others.removeClass("active");
+                $this.addClass("active");
+
+                // Scroll to tab content (for mobile)
+                if ($(window).width() < 992) {
+                    $("html, body").animate(
+                        {
+                            scrollTop: $("#tmGallery").offset().top
+                        },
+                        200
+                    );
+                }
+            });
+
+            // Magnific Pop up
+            $('.tm-gallery').magnificPopup({
+                delegate: 'a',
+                type: 'image',
+                gallery: { enabled: true }
+            });
+
+            // Testimonials carousel
+            $('.tm-carousel').slick({
+                dots: true,
+                infinite: false,
+                speed: 300,
+                slidesToShow: 1,
+                slidesToScroll: 1
+            });
+        });
+
+    </script>
+</body>
+
+</html>
