@@ -19,6 +19,7 @@
       <a href="#products">Products</a>
       <a href="#capabilities">Services</a>
       <a href="#applications">Applications</a>
+      <a href="#knowledge">Knowledge</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </div>
@@ -258,6 +259,52 @@
     </div>
   </section>
 
+  <section class="section" id="knowledge">
+    <div class="wrap">
+      <p class="section-eyebrow">Knowledge</p>
+      <h2>Knowledge Base</h2>
+      <p class="section-lede">Fundamentals and application notes on infrared calibration and optical measurement, to help you select and use blackbody radiation sources.</p>
+
+      <div class="knowledge-list">
+        <details class="kb-article">
+          <summary><span class="kb-no">KB-01</span><h3>What Is a Blackbody Radiation Source?</h3><span class="kb-tag">Basics</span></summary>
+          <div class="kb-body">
+            <p>A blackbody is the idealized thermal radiator in physics: it absorbs all incident radiation and emits a continuous spectrum determined solely by its temperature. The spectral distribution is described by <strong>Planck's law</strong> — as temperature rises, total radiated power grows rapidly and the peak wavelength shifts shorter (Wien's displacement law). A 300 ℃ surface peaks near 5.1 μm, right in the response band of long-wave infrared detectors.</p>
+            <p>Real blackbodies approximate the ideal with a high-emissivity (ε ≥ 0.95) uniform radiating face under precision temperature control. Extended-area blackbody sources are the standard reference for <strong>thermal camera calibration, detector responsivity testing and thermometry verification</strong>. Higher emissivity and better facial uniformity mean more trustworthy calibration.</p>
+            <p>Three selection criteria: the <strong>source area</strong> must cover the instrument's field of view; the <strong>temperature range</strong> must cover your measurement span; and the <strong>stability</strong> (e.g. ±0.01 ℃) determines calibration repeatability.</p>
+          </div>
+        </details>
+
+        <details class="kb-article">
+          <summary><span class="kb-no">KB-02</span><h3>Why Thermal Cameras Need Blackbody Calibration</h3><span class="kb-tag">Application</span></summary>
+          <div class="kb-body">
+            <p>A thermal camera converts detected radiation into temperature; the accuracy of that conversion chain must be verified against a radiation reference of known temperature. The standard procedure aims the camera at a blackbody set to several temperature points, records the deviation between reading and true value, and fits a correction curve.</p>
+            <p>Common calibration items include <strong>radiometric accuracy</strong> (reading error at multiple points), <strong>uniformity</strong> (consistency across the field of view), and <strong>NETD</strong> (noise equivalent temperature difference). Metrology practice typically requires the blackbody face to be at least 1.5 times the tested instrument's field of view so the target fully fills it.</p>
+            <p>Suggested interval: industrial thermal cameras at least annually; instruments used for metrology or R&amp;D every six months, or verified against a single-point blackbody before each critical test.</p>
+          </div>
+        </details>
+
+        <details class="kb-article">
+          <summary><span class="kb-no">KB-03</span><h3>How Differential Blackbodies Work</h3><span class="kb-tag">Technology</span></summary>
+          <div class="kb-body">
+            <p>Beyond constant-temperature mode, a <strong>differential blackbody</strong> lets the source face sit at a set <strong>offset relative to ambient temperature</strong>. For example, with a −15 to +35 ℃ differential at 25 ℃ ambient, the face temperature tracks ambient with a precise, programmable bias.</p>
+            <p>The core value is <strong>simulating realistic ΔT targets</strong>: night-vision devices, security IR cameras and pedestrian-recognition systems care about target-to-background temperature difference, not absolute temperature. A differential blackbody paired with target patterns quantitatively tests an IR system's ability to detect and resolve small ΔT.</p>
+            <p>Selection note: the differential range is referenced to ambient temperature (e.g. 25 ℃). Confirm your lab's typical ambient swing before ordering; for high-accuracy ΔT applications choose a model with ±0.01 ℃ stability or better.</p>
+          </div>
+        </details>
+
+        <details class="kb-article">
+          <summary><span class="kb-no">KB-04</span><h3>Infrared Emissivity: The No.1 Source of Thermometry Error</h3><span class="kb-tag">Basics</span></summary>
+          <div class="kb-body">
+            <p>Emissivity ε is the ratio of a surface's radiating capability to that of a blackbody — matte paint is about 0.95, polished aluminum as low as 0.05. An IR thermometer assumes an emissivity value when converting radiation to temperature; a wrong setting introduces large errors. At a true 50 ℃ with emissivity set to 0.95 but actually 0.9, the reading can be off by several degrees.</p>
+            <p>Practical fixes: <strong>apply high-emissivity tape or matte paint</strong> to the target surface (ε ≈ 0.95–0.97), or <strong>verify on-site against a blackbody</strong>. This is why acceptance procedures for IR measurement systems almost always require a portable blackbody on hand.</p>
+            <p>Two additional pitfalls: the emissivity of polished metals varies strongly with viewing angle, and low-temperature targetsindoors pick up reflected ambient radiation. Both make readings drift; a quick blackbody check is the fastest way to isolate them.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="about">
     <div class="wrap">
       <p class="section-eyebrow">About</p>
@@ -269,8 +316,8 @@
         </div>
         <dl class="fact-sheet">
           <div><dt>COMPANY</dt><dd>Tianjin Zhongwei Automation Technology Co., Ltd.</dd></div>
-          <div><dt>ADDRESS</dt><dd>F46, North China Innovation &amp; Entrepreneurship Park, No. 15 Jinwei Road, Yixingbu Town, Beichen District, Tianjin, China</dd></div>
-          <div><dt>CONTACT</dt><dd>Cui Yu</dd></div>
+          <div><dt>ADDRESS</dt><dd>Building 31-2, Yougu New Science Park, Beichen District, Tianjin, China</dd></div>
+          <div><dt>CONTACT</dt><dd>Chris Cui</dd></div>
           <div><dt>TEL</dt><dd><a href="tel:+8613821447666">+86 138 2144 7666</a></dd></div>
           <div><dt>EMAIL</dt><dd><a href="mailto:tjzwkj@139.com">tjzwkj@139.com</a></dd></div>
         </dl>
@@ -286,10 +333,10 @@
       <div class="contact-grid">
         <div class="contact-card">
           <h3>Direct contact</h3>
-          <div class="contact-line"><span class="k">CONTACT</span><span>Cui Yu</span></div>
+          <div class="contact-line"><span class="k">CONTACT</span><span>Chris Cui</span></div>
           <div class="contact-line"><span class="k">TEL</span><span><a href="tel:+8613821447666">+86 138 2144 7666</a></span></div>
           <div class="contact-line"><span class="k">EMAIL</span><span><a href="mailto:tjzwkj@139.com">tjzwkj@139.com</a></span></div>
-          <div class="contact-line"><span class="k">ADDRESS</span><span>F46, North China Innovation &amp; Entrepreneurship Park, No. 15 Jinwei Road, Yixingbu Town, Beichen District, Tianjin, China</span></div>
+          <div class="contact-line"><span class="k">ADDRESS</span><span>Building 31-2, Yougu New Science Park, Beichen District, Tianjin, China</span></div>
           <div class="contact-line"><span class="k">HOURS</span><span>Mon–Fri 09:00–18:00 (GMT+8)</span></div>
         </div>
         <form class="inquiry-form" action="https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID" method="POST">

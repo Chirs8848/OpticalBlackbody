@@ -19,6 +19,7 @@
       <a href="#products">产品</a>
       <a href="#capabilities">服务</a>
       <a href="#applications">应用</a>
+      <a href="#knowledge">知识</a>
       <a href="#about">关于</a>
       <a href="#contact">联系</a>
     </div>
@@ -260,20 +261,66 @@
     </div>
   </section>
 
+  <section class="section" id="knowledge">
+    <div class="wrap">
+      <p class="section-eyebrow">Knowledge</p>
+      <h2>专业知识</h2>
+      <p class="section-lede">红外标定与光学测控的基础知识与应用要点，帮助您更好地选型与使用黑体辐射源。</p>
+
+      <div class="knowledge-list">
+        <details class="kb-article">
+          <summary><span class="kb-no">KB-01</span><h3>什么是黑体辐射源？红外标定的物理基准</h3><span class="kb-tag">基础</span></summary>
+          <div class="kb-body">
+            <p>黑体（Blackbody）是热力学中的理想辐射体：它吸收全部入射辐射，并按温度以连续光谱向外辐射能量。其光谱能量分布由<strong>普朗克黑体辐射定律</strong>描述——温度升高时辐射总量急剧增大，且辐射峰值波长向短波方向移动（维恩位移定律）。例如 300 ℃ 的物体辐射峰值约为 5.1 μm，恰落在长波红外探测器的响应波段。</p>
+            <p>现实中不存在理想黑体，工程上用高发射率（ε ≥ 0.95）的均匀辐射面来逼近。面源黑体以精密控温的平面辐射面为基准，广泛用于<strong>红外热像仪标定、探测器响应度测试与测温系统校验</strong>。发射率越高、面温越均匀，标定结果越可信。</p>
+            <p>选型三要素：<strong>面源尺寸</strong>需覆盖被测热像仪视场；<strong>温度范围</strong>需覆盖应用测温区间；<strong>控温稳定度</strong>（如 ±0.01 ℃）决定标定复现性。</p>
+          </div>
+        </details>
+
+        <details class="kb-article">
+          <summary><span class="kb-no">KB-02</span><h3>红外热像仪为什么需要黑体标定？</h3><span class="kb-tag">应用</span></summary>
+          <div class="kb-body">
+            <p>红外热像仪通过探测器接收目标辐射并换算为温度，这个换算链路的精度必须依靠已知温度的辐射基准来校准。标定的通行做法是：让热像仪对准设定在若干个温度点的黑体面源，记录输出读数与真值的偏差，拟合校正曲线。</p>
+            <p>常见标定项包括：<strong>整机测温精度</strong>（多点温度下读数误差）、<strong>均匀性</strong>（视场内不同区域对同一温度的读数一致性）、<strong>NETD（噪声等效温差）</strong>（能分辨的最小温差）。计量机构通常要求黑体面源直径至少为被测仪器视场的 1.5 倍以上，以保证充满视场。</p>
+            <p>标定周期建议：工业现场使用的热像仪每年至少标定一次；用于计量或研发测量的仪器建议每半年一次，或每次重要测试前用单点黑体做核查。</p>
+          </div>
+        </details>
+
+        <details class="kb-article">
+          <summary><span class="kb-no">KB-03</span><h3>差分黑体的原理与用途</h3><span class="kb-tag">技术</span></summary>
+          <div class="kb-body">
+            <p>差分黑体（Differential Blackbody）在恒温工作模式之外，支持让面源温度<strong>相对环境温度偏置一个设定差值</strong>。例如 25 ℃ 室温下设定 −15~+35 ℃ 差分，面源实际温度即在 10~60 ℃ 区间内相对室温精确偏移。</p>
+            <p>差分模式的核心价值在于<strong>模拟真实场景中的温差目标</strong>：夜视器材、安防红外摄像机、车辆行人识别系统的测试关心的不是绝对温度，而是目标与背景的温差（ΔT）。差分黑体配上靶标图案，即可定量考核红外系统的小温差探测与识别能力。</p>
+            <p>选型提示：差分范围与实验室环境温度相关（如 25 ℃ 室温），报价前请确认实验室的常年温度波动范围；对 ΔT 精度要求高的应用，建议选择温控稳定度 ±0.01 ℃ 及以上的型号。</p>
+          </div>
+        </details>
+
+        <details class="kb-article">
+          <summary><span class="kb-no">KB-04</span><h3>红外发射率：测温误差的第一来源</h3><span class="kb-tag">基础</span></summary>
+          <div class="kb-body">
+            <p>发射率 ε 是物体表面辐射能力相对黑体的比值，哑光漆面约 0.95，抛光铝可低至 0.05。红外测温仪假定一个发射率值换算温度——设定错误会带来显著误差：目标 50 ℃、ε 设成 0.95 而实际为 0.9 时，测温可能偏差数度。</p>
+            <p>工程上提高测量可靠性的常用手段：<strong>在目标表面贴高发射率胶带或涂哑光漆</strong>（ε ≈ 0.95~0.97），或<strong>用黑体做现场比对校正</strong>。这也是为什么红外测温系统的验收规程几乎都要求配一台便携黑体。</p>
+            <p>另外注意两个常见坑：光滑金属表面的发射率随观察角度显著变化；中低温目标在室内会叠加环境反射的辐射。两者都会使读数漂移，用黑体核查是排查这类问题最直接的手段。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="about">
     <div class="wrap">
       <p class="section-eyebrow">About</p>
       <h2>关于我们</h2>
       <div class="about-grid">
         <div>
-          <p>天津中微自动化科技有限公司位于天津市北辰区华北创新创业产业园。公司专注光学设备方向，自主研发生产红外面源差分黑体辐射源、加热制冷双向温控台、滤光片轮控制系统及光管、运动控制器等配套产品，掌握核心技术，为红外标定与光学实验提供设备与方案。</p>
+          <p>天津中微自动化科技有限公司位于天津市北辰区优谷新科园。公司专注光学设备方向，自主研发生产红外面源差分黑体辐射源、加热制冷双向温控台、滤光片轮控制系统及光管、运动控制器等配套产品，掌握核心技术，为红外标定与光学实验提供设备与方案。</p>
           <p>公司同时为大鹏激光设备一级代理商，可代理销售激光打标机、激光焊机、激光切割机、激光切管机等全系列激光设备。</p>
         </div>
         <dl class="fact-sheet">
           <div><dt>公司</dt><dd>天津中微自动化科技有限公司</dd></div>
-          <div><dt>地址</dt><dd>天津市北辰区宜兴埠镇津围公路 15 号华北创新创业产业园 F46</dd></div>
-          <div><dt>联系人</dt><dd>崔宇</dd></div>
-          <div><dt>电话</dt><dd><a href="tel:13821447666">13821447666</a></dd></div>
+          <div><dt>地址</dt><dd>天津市北辰区优谷新科园 31-2 号楼</dd></div>
+          <div><dt>联系人</dt><dd>崔先生</dd></div>
+          <div><dt>电话</dt><dd><a href="tel:+8613821447666">+86 138 2144 7666</a></dd></div>
           <div><dt>邮箱</dt><dd><a href="mailto:tjzwkj@139.com">tjzwkj@139.com</a></dd></div>
         </dl>
       </div>
@@ -288,10 +335,10 @@
       <div class="contact-grid">
         <div class="contact-card">
           <h3>直接联系</h3>
-          <div class="contact-line"><span class="k">CONTACT</span><span>崔宇</span></div>
-          <div class="contact-line"><span class="k">TEL</span><span><a href="tel:13821447666">13821447666</a></span></div>
+          <div class="contact-line"><span class="k">CONTACT</span><span>崔先生</span></div>
+          <div class="contact-line"><span class="k">TEL</span><span><a href="tel:+8613821447666">+86 138 2144 7666</a></span></div>
           <div class="contact-line"><span class="k">EMAIL</span><span><a href="mailto:tjzwkj@139.com">tjzwkj@139.com</a></span></div>
-          <div class="contact-line"><span class="k">ADDRESS</span><span>天津市北辰区宜兴埠镇津围公路 15 号华北创新创业产业园 F46</span></div>
+          <div class="contact-line"><span class="k">ADDRESS</span><span>天津市北辰区优谷新科园 31-2 号楼</span></div>
           <div class="contact-line"><span class="k">HOURS</span><span>周一至周五 09:00–18:00</span></div>
         </div>
         <form class="inquiry-form" action="https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID" method="POST">
