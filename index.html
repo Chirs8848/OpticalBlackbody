@@ -1,418 +1,238 @@
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>天津中微自动化科技有限公司 | Tianjin Zhongwei Automation Technology Co., Ltd.</title>
-    <link href="https://fonts.googleapis.com/css?family=Lato:400" rel="stylesheet" />
-    <link href="css/bootstrap.min.css" rel="stylesheet" />
-    <link href="fontawesome/css/all.min.css" rel="stylesheet" />
-    <link href="slick/slick.css" rel='stylesheet' />
-    <link href="slick/slick-theme.css" rel='stylesheet' />
-    <link href="css/templatemo-real-dynamic.css" rel="stylesheet" />
-    <style>
-        /* 多语言切换按钮样式（统一代码1标准） */
-        .lang-switch{
-            position:fixed;
-            top:20px;
-            right:20px;
-            z-index:9999;
-            display:flex;
-            gap:10px;
-            background:rgba(0,0,0,0.6);
-            padding:6px 12px;
-            border-radius:30px;
-        }
-        .lang-btn{
-            padding:4px 10px;
-            border:none;
-            background:transparent;
-            color:#fff;
-            cursor:pointer;
-            font-size:14px;
-            border-radius:20px;
-            transition:all 0.3s;
-        }
-        .lang-btn.active{
-            background:#fff;
-            color:#000;
-        }
-        /* 基础文字样式 & 多语言切换基础控制（统一代码1标准） */
-        .text-en, .text-cn{
-            line-height:1.8;
-        }
-        .text-cn{
-            display: none;
-        }
-        /* 企业名称字号优化（统一代码1标准） */
-        .tm-site-name {
-            font-size:28px !important;
-        }
-        .tm-site-name .text-cn {
-            font-size:32px !important;
-            display:block;
-            margin-top:8px;
-        }
-        /* 联系信息样式优化 - 核心调整 */
-        .contact-info-item {
-            margin-bottom: 8px !important; /* 紧凑行间距 */
-            line-height: 1.5; /* 文字行高优化 */
-        }
-        /* 响应式适配（完全沿用代码1的适配逻辑） */
-        @media(max-width:768px){
-            .lang-switch{
-                top:10px;
-                right:10px;
-                padding:4px 8px;
-            }
-            .lang-btn{
-                font-size:12px;
-                padding:3px 8px;
-            }
-            .parallax-window {
-                height: 250px !important;
-            }
-            .col-lg-6 p, .col-md-4 p, .col-lg-4 p{
-                line-height:1.8;
-                font-size:14px;
-            }
-            /* 移动端联系信息进一步紧凑 */
-            .contact-info-item {
-                margin-bottom: 5px !important;
-                font-size: 13px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中微光学黑体 · 红外面源辐射黑体与温控设备 | Blackbody Source</title>
+<meta name="description" content="天津中微自动化科技有限公司：红外面源辐射黑体、加热制冷双向温控台、滤光片轮控制器，服务于红外热像仪标定、探测器测试与光学实验。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <!-- 多语言切换按钮（位置/样式统一代码1） -->
-    <div class="lang-switch">
-        <button class="lang-btn active" data-lang="en">EN</button>
-        <button class="lang-btn" data-lang="cn">中</button>
-    </div>
 
-    <!-- 头部导航（字体大小/位置统一代码1，保留原内容） -->
-    <div class="tm-container">
-        <div class="tm-site-header"></div>
-        <div class="tm-site-header-overlay">
-            <div class="tm-header-stripe ml-auto"></div>
-            <div class="tm-header-stripe tm-header-stripe-short ml-auto"></div>
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-lg-4 tm-site-header-left">
-                        <h1 class="text-uppercase tm-site-name" style="font-size: 37px;">
-                            <span class="text-en">Tianjin Zhongwei Automation Technology Co., Ltd.</span>
-                            <span class="text-cn">天津中微自动化科技有限公司</span>
-                        </h1>
-                        <p class="text-white mb-0 tm-site-desc" style="font-size: 30px;">
-                            <span class="text-en">Professional Provider of High-Precision Blackbody Radiation Sources</span>
-                            <span class="text-cn">高精度黑体辐射源专业提供商</span>
-                        </p>
-                    </div>
-                    <div class="col-lg-8 tm-site-header-right">
-                        <nav class="navbar navbar-expand-lg">
-                            <button class="navbar-toggler toggler-example" type="button" data-toggle="collapse"
-                                data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
-                                aria-label="Toggle navigation">
-                                <span class="dark-blue-text"><i class="fas fa-bars text-white"></i></span>
-                            </button>
-                            <div class="collapse navbar-collapse tm-nav" id="navbarNav">
-                                <ul class="navbar-nav ml-auto">
-                                    <li class="nav-item active">
-                                        <a class="nav-link tm-nav-link" href="index.html">
-                                            <span class="text-en">Home</span><span class="text-cn">首页</span>
-                                        </a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link tm-nav-link" href="about.html">
-                                            <span class="text-en">About Us</span><span class="text-cn">关于我们</span>
-                                        </a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link tm-nav-link" href="gallery.html">
-                                            <span class="text-en">Product Showcase</span><span class="text-cn">产品展示</span>
-                                        </a>
-                                    </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link tm-nav-link" href="contact.html">
-                                            <span class="text-en">Contact Us</span><span class="text-cn">联系我们</span>
-                                        </a>
-                                    </li>
-                                </ul>
-                            </div>
-                        </nav>
-                    </div>
-                </div>
-            </div>
+<nav class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="#"><span class="tick">▮</span> 中微光学黑体 <span class="brand-lat" style="color:var(--ink-faint)">BLACKBODY SOURCE</span></a>
+    <div class="nav-links">
+      <a href="#products">产品</a>
+      <a href="#applications">应用</a>
+      <a href="#about">关于</a>
+      <a href="#contact">联系</a>
+    </div>
+    <a class="lang-toggle" href="en/index.html" hreflang="en">EN</a>
+  </div>
+</nav>
+
+<div class="thermal-bar" role="presentation"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="hero-eyebrow">Blackbody Radiation Source</p>
+      <h1>面源黑体辐射源<br>红外测量的校准基准</h1>
+      <p class="hero-sub">天津中微自动化科技有限公司专注光学仪器：红外面源辐射黑体、加热制冷双向温控台、滤光片轮控制系统——为红外热像仪标定、探测器测试与光学实验提供可靠基准。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#contact">获取技术参数与报价</a>
+        <a class="btn btn-ghost" href="#products">查看产品</a>
+      </div>
+    </div>
+    <figure class="planck-panel">
+      <!-- 普朗克黑体辐射光谱：不同温度下的 B(λ,T) -->
+      <svg viewBox="0 0 520 250" width="100%" height="auto" role="img" aria-label="普朗克黑体辐射光谱曲线，温度越高辐射峰值越强且越向短波移动">
+        <defs>
+          <linearGradient id="g1200" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#b23a48"/><stop offset="0.7" stop-color="#f5c97b"/>
+          </linearGradient>
+        </defs>
+        <!-- 网格与坐标轴 -->
+        <g stroke="#2b2f39" stroke-width="1">
+          <line x1="30" y1="20" x2="30" y2="210"/>
+          <line x1="30" y1="210" x2="510" y2="210"/>
+          <line x1="99" y1="210" x2="99" y2="214"/><line x1="167" y1="210" x2="167" y2="214"/>
+          <line x1="236" y1="210" x2="236" y2="214"/><line x1="304" y1="210" x2="304" y2="214"/>
+          <line x1="373" y1="210" x2="373" y2="214"/><line x1="441" y1="210" x2="441" y2="214"/>
+          <line x1="510" y1="210" x2="510" y2="214"/>
+          <line x1="30" y1="110" x2="510" y2="110" stroke-dasharray="2 5" opacity="0.5"/>
+        </g>
+        <g fill="#6d6960" font-family="IBM Plex Mono, monospace" font-size="10">
+          <text x="92" y="228">2</text><text x="160" y="228">4</text><text x="229" y="228">6</text>
+          <text x="297" y="228">8</text><text x="366" y="228">10</text><text x="434" y="228">12</text>
+          <text x="498" y="228">14</text>
+          <text x="14" y="150" fill="#4a463f">B(λ,T)</text>
+          <text x="480" y="244">λ / μm</text>
+        </g>
+        <!-- 曲线：1200K / 1000K / 800K / 600K -->
+        <g fill="none" stroke-width="2" stroke-linecap="round">
+          <path d="M30,209 C55,207 85,185 110,110 C118,80 124,55 134,48 C150,38 170,55 200,85 C240,125 330,165 500,200" stroke="url(#g1200)"/>
+          <path d="M30,210 C60,209 95,190 128,120 C138,88 150,72 165,70 C190,66 230,92 265,115 C320,150 400,180 500,203" stroke="#e07b39" opacity="0.85"/>
+          <path d="M30,210 C70,209 110,190 152,140 C165,115 178,104 192,103 C220,100 265,120 305,138 C365,160 430,185 505,205" stroke="#b23a48" opacity="0.65"/>
+          <path d="M30,210 C90,209 140,190 194,155 C205,148 215,143 228,142 C255,140 300,150 340,158 C400,168 450,185 505,200" stroke="#5b2a48" opacity="0.85"/>
+        </g>
+        <g fill="#9b968b" font-family="IBM Plex Mono, monospace" font-size="10">
+          <text x="120" y="40">1200K</text><text x="180" y="62">1000K</text>
+          <text x="210" y="95">800K</text><text x="250" y="132">600K</text>
+        </g>
+      </svg>
+      <figcaption>普朗克黑体辐射定律 B(λ,T)：温度升高，辐射峰值向短波方向移动——这正是黑体用于红外校准的物理基础。</figcaption>
+      <div class="readout">
+        <div class="readout-cell"><span class="k">T_NOW 当前</span><span class="v">20.3 <em>℃</em></span></div>
+        <div class="readout-cell"><span class="k">T_SET 设定</span><span class="v">25.0 <em>℃</em></span></div>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<main>
+  <section class="section" id="products">
+    <div class="wrap">
+      <p class="section-eyebrow">Products</p>
+      <h2>产品</h2>
+      <p class="section-lede">三类自研光学设备，覆盖红外校准、精密控温与光路切换需求。详细技术参数与选型建议，请直接联系我们。</p>
+
+      <article class="product">
+        <figure class="product-fig">
+          <img src="assets/img/blackbody.jpg" alt="红外面源辐射黑体：铝型材控制主机与暗腔黑体面">
+          <figcaption>红外面源辐射黑体 · 实拍</figcaption>
+        </figure>
+        <div>
+          <h3>红外面源辐射黑体</h3>
+          <p class="en-name">Blackbody Radiation Source</p>
+          <p>用于红外热像仪、红外探测器与测温系统的标定与校准。精密控温腔体配合均匀发射面，提供稳定可信的红外辐射基准；口径与控温范围可按测试需求选型定制。</p>
+          <ul class="spec-list">
+            <li>面源发射，出射口径可按需求选型</li>
+            <li>独立控温主机 + 黑体腔体，触屏人机界面</li>
+            <li>支持红外热像仪整机标定、探测器响应测试</li>
+          </ul>
+          <p class="ask"><a href="#contact">索取技术参数表与报价 →</a></p>
         </div>
-        <div class="tm-header-stripe w-100"></div>
-    </div>
+      </article>
 
-    <!-- 视差主图（保留原内容，适配代码1的响应式高度） -->
-    <div class="tm-container">
-        <div class="parallax-window" data-parallax="scroll" data-image-src="img/real-dynamic-banner-01.jpg"></div>
-    </div>
-
-    <!-- 主体内容（保留所有原信息，统一行高/字体适配代码1） -->
-    <div class="tm-container bg-white">
-        <div class="tm-header-stripe w-100"></div>
-        <div class="container-fluid">
-            <section class="row tm-mb-1">
-                <h2 class="col-12 text-center tm-text-primary tm-my-1 tm-intro-text">
-                    <span class="text-en">Professional Solutions for Blackbody Radiation Sources</span>
-                    <span class="text-cn">专业黑体辐射源解决方案</span>
-                </h2>
-                <div class="col-lg-4 text-center">
-                    <div class="tm-box-1">
-                        <i class="fas fa-microchip fa-4x tm-icon-1"></i>
-                        <h3 class="tm-h3 tm-text-primary">
-                            <span class="text-en">Advanced Technology</span>
-                            <span class="text-cn">先进技术</span>
-                        </h3>
-                        <p>
-                            <span class="text-en">We offer high-precision temperature control systems for industrial applications.</span>
-                            <span class="text-cn">高精度温度控制系统。</span>
-                        </p>
-                    </div>
-                </div>
-                <div class="col-lg-4 text-center">
-                    <div class="tm-box-1">
-                        <i class="fas fa-cogs fa-4x tm-icon-1"></i>
-                        <h3 class="tm-h3 tm-text-primary">
-                            <span class="text-en">Customized Solutions</span>
-                            <span class="text-cn">定制化方案</span>
-                        </h3>
-                        <p>
-                            <span class="text-en">We develop tailor-made solutions based on our clients' specific requirements.</span>
-                            <span class="text-cn">根据客户实际需求，量身定制解决方案。</span>
-                        </p>
-                    </div>
-                </div>
-                <div class="col-lg-4 text-center">
-                    <div class="tm-box-1">
-                        <i class="fas fa-handshake-angle fa-4x tm-icon-1"></i>
-                        <h3 class="tm-h3 tm-text-primary">
-                            <span class="text-en">Comprehensive Service</span>
-                            <span class="text-cn">专业服务</span>
-                        </h3>
-                        <p>
-                            <span class="text-en">We provide a full range of services from design and production to after-sales support.</span>
-                            <span class="text-cn">从设计、生产到售后支持的一站式服务体系。</span>
-                        </p>
-                    </div>
-                </div>
-            </section>
-
-            <div class="row tm-mb-1">
-                <div class="col-lg-4">
-                    <div class="tm-bg-gray tm-box-2">
-                        <i class="fas fa-3x fa-signs-post tm-mb-3"></i>
-                        <h3 class="tm-text-primary tm-h3">
-                            <span class="text-en">Our Capabilities</span>
-                            <span class="text-cn">我们能为您做什么？</span>
-                        </h3>
-                        <p class="tm-mb-4">
-                            <span class="text-en">We supply reliable blackbody infrared radiation source products for various industries.</span>
-                            <span class="text-cn">提供可靠的黑体红外辐热源产品。</span>
-                        </p>
-                        <ul class="tm-mb-4">
-                            <li><span class="text-en">Custom Blackbody Radiation Source Development</span><span class="text-cn">定制黑体辐射源</span></li>
-                            <li><span class="text-en">Ethernet & RS485 Data Communication Integration</span><span class="text-cn">以太网、RS485数据通讯</span></li>
-                            <li><span class="text-en">Upper Computer Software Development</span><span class="text-cn">上位机软件</span></li>
-                            <li><span class="text-en">Optical Tubes, Filter Wheels, Motion Controllers & Related Products</span><span class="text-cn">光管，滤光轮，运动控制器等产品</span></li>
-                            <li><span class="text-en">Operational Training & After-Sales Service</span><span class="text-cn">使用培训和售后服务</span></li>
-                        </ul>
-                        <a href="contact.html" class="d-block text-right btn-pad btn-text">
-                            <span class="text-en">Contact Us</span><span class="text-cn">联系我们</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <i class="fas fa-industry fa-5x tm-icon-2 d-block text-center"></i>
-                    <div class="tm-bg-gray tm-box-2">
-                        <h3 class="tm-text-primary tm-h3">
-                            <span class="text-en">Independent R&D and Production</span>
-                            <span class="text-cn">自主研发生产</span>
-                        </h3>
-                        <p class="tm-mb-5">
-                            <span class="text-en">We maintain independent R&D and production capabilities, mastering core technologies in our field.</span>
-                            <span class="text-cn">自主研发自主生产，掌握核心技术。</span>
-                        </p>
-                        <div class="text-center">
-                            <a href="about.html" class="btn btn-primary rounded-0">
-                                <span class="text-en">Learn More</span><span class="text-cn">了解详情</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <i class="fas fa-headset fa-5x tm-icon-2 d-block text-center"></i>
-                    <div class="tm-bg-gray tm-box-2">
-                        <h3 class="tm-text-primary tm-h3">
-                            <span class="text-en">After-Sales Support</span>
-                            <span class="text-cn">售后支持</span>
-                        </h3>
-                        <p class="tm-mb-5">
-                            <span class="text-en">We provide 24/7 technical support and ongoing equipment maintenance services to our clients.</span>
-                            <span class="text-cn">24小时技术支持，长期提供技术支持，维护服务。</span>
-                        </p>
-                        <div class="text-center">
-                            <a href="contact.html" class="btn btn-secondary rounded-0">
-                                <span class="text-en">Get in Touch</span><span class="text-cn">立即联系</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="tm-mb-2">
-                <h2 class="text-center tm-text-primary tm-h2-big tm-mb-6">
-                    <span class="text-en">Client Testimonials</span>
-                    <span class="text-cn">客户好评</span>
-                </h2>
-                <div class="col-lg-6 mx-auto tm-mb-4">
-                    <div class="tm-carousel">
-                        <div class="text-center">
-                            <h3 class="tm-mb-4 tm-text-dark-gray">
-                                <span class="text-en">High-Quality Equipment</span><span class="text-cn">高品质设备</span>
-                            </h3>
-                            <p class="tm-mb-4">
-                                <span class="text-en">The blackbody radiation source equipment provided by Zhongwei features stable performance, long service life, and high precision.</span>
-                                <span class="text-cn">中微提供的黑体辐射源设备性能稳定、使用寿命长，精度高。</span>
-                            </p>
-                            <div class="rating">
-                                <span class="star fas fa-star checked"></span>
-                                <span class="star fas fa-star checked"></span>
-                                <span class="star fas fa-star checked"></span>
-                                <span class="star fas fa-star checked"></span>
-                                <span class="star fas fa-star checked"></span>
-                            </div>
-                        </div>
-                        <div class="text-center">
-                            <h3 class="tm-mb-4 tm-text-dark-gray">
-                                <span class="text-en">Professional Service</span><span class="text-cn">专业服务</span>
-                            </h3>
-                            <p class="tm-mb-4">
-                                <span class="text-en">The technical team is professional and accountable, with prompt after-sales response, making them a worthy long-term partner.</span>
-                                <span class="text-cn">技术团队专业负责，售后响应及时，值得长期合作。</span>
-                            </p>
-                            <div class="rating">
-                                <span class="star fas fa-star checked"></span>
-                                <span class="star fas fa-star checked"></span>
-                                <span class="star fas fa-star checked"></span>
-                                <span class="star fas fa-star checked"></span>
-                                <span class="star fas fa-star checked"></span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row tm-mb-7">
-                <div class="col-lg-3 col-sm-6 mb-lg-0 mb-5">
-                    <h3 class="tm-text-primary tm-mb-4">
-                        <span class="text-en">Our Services</span><span class="text-cn">我们的服务</span>
-                    </h3>
-                    <nav class="tm-nav-secondary">
-                        <ul>
-                            <li><a href="#"><span class="text-en">Equipment Design & Development</span><span class="text-cn">设备设计</span></a></li>
-                            <li><a href="#"><span class="text-en">Production Line Upgrades</span><span class="text-cn">生产线升级</span></a></li>
-                            <li><a href="#"><span class="text-en">Technical Consulting</span><span class="text-cn">技术支持</span></a></li>
-                            <li><a href="#"><span class="text-en">Maintenance Services</span><span class="text-cn">维保服务</span></a></li>
-                        </ul>
-                    </nav>
-                </div>
-                <div class="col-lg-3 col-sm-6 mb-lg-0 mb-5">
-                    <h3 class="tm-text-primary tm-mb-4">
-                        <span class="text-en">Our Pages</span><span class="text-cn">我们的页面</span>
-                    </h3>
-                    <nav class="tm-nav-secondary">
-                        <ul>
-                            <li><a href="about.html"><span class="text-en">About Us</span><span class="text-cn">关于我们</span></a></li>
-                            <li><a href="gallery.html"><span class="text-en">Product Showcase</span><span class="text-cn">产品展示</span></a></li>
-                            <li><a href="contact.html"><span class="text-en">Contact Information</span><span class="text-cn">联系方式</span></a></li>
-                            <li><a href="#"><span class="text-en">Case Studies</span><span class="text-cn">案例展示</span></a></li>
-                        </ul>
-                    </nav>
-                </div>
-                <div class="col-lg-3 col-sm-6 mb-lg-0 mb-5">
-                    <h3 class="tm-text-primary tm-mb-4">
-                        <span class="text-en">Main Menu</span><span class="text-cn">主菜单</span>
-                    </h3>
-                    <nav class="tm-nav-secondary">
-                        <ul>
-                            <li><a href="index.html"><span class="text-en">Home</span><span class="text-cn">首页</span></a></li>
-                            <li><a href="about.html"><span class="text-en">About Us</span><span class="text-cn">关于我们</span></a></li>
-                            <li><a href="gallery.html"><span class="text-en">Product Showcase</span><span class="text-cn">产品展示</span></a></li>
-                            <li><a href="contact.html"><span class="text-en">Contact Us</span><span class="text-cn">联系我们</span></a></li>
-                        </ul>
-                    </nav>
-                </div>
-                <!-- 优化后的联系信息区域 -->
-                <div class="col-lg-3 col-sm-6 mb-lg-0 mb-5">
-                    <h3 class="tm-text-primary tm-mb-4">
-                        <span class="text-en">Contact Information</span><span class="text-cn">联系方式</span>
-                    </h3>
-                    <!-- 公司名 - 添加building图标，与其他图标风格统一 -->
-                    <p class="contact-info-item"><i class="fas fa-building mr-2"></i><span class="text-en">Tianjin Zhongwei Automation Technology Co., Ltd.</span><span class="text-cn">天津中微自动化科技有限公司</span></p>
-                    <!-- 地址 - 紧凑行间距 -->
-                    <p class="contact-info-item"><i class="fas fa-map-marker-alt mr-2"></i><span class="text-en">No. F46, Huabei Innovation and Entrepreneurship Industrial Park, No. 15 Jinwei Highway, Yixingbu Town, Beichen District, Tianjin</span><span class="text-cn">天津市北辰区宜兴埠镇津围公路15号华北创新创业产业园F46号</span></p>
-                    <!-- 联系人 -->
-                    <p class="contact-info-item"><i class="fas fa-user mr-2"></i><span class="text-en">Mr. Chirs</span><span class="text-cn">崔先生</span></p>
-                    <!-- 电话 -->
-                    <p class="contact-info-item"><i class="fas fa-phone mr-2"></i>13821447666</p>
-                    <!-- 邮箱 -->
-                    <p class="contact-info-item"><i class="fas fa-envelope mr-2"></i>tjzwkj@139.com</p>
-                </div>
-            </div>
-
-            <footer class="row">
-                <p class="mb-0 w-100 text-center col-12">
-                    <span class="text-en">© 2025 Tianjin Zhongwei Automation Technology Co., Ltd. All rights reserved.</span>
-                    <span class="text-cn">© 2025 天津中微自动化科技有限公司 版权所有</span>
-                </p>
-            </footer>
+      <article class="product">
+        <figure class="product-fig">
+          <img src="assets/img/thermal-plate.jpg" alt="加热制冷双向温控台：触屏控制主机与温控样品台">
+          <figcaption>加热制冷双向温控台 · 实拍</figcaption>
+        </figure>
+        <div>
+          <h3>加热制冷双向温控台</h3>
+          <p class="en-name">Bidirectional Heating &amp; Cooling Stage</p>
+          <p>半导体帕尔贴方案，同一台设备实现加热与制冷双向控温，样品台温度直接数字设定。触屏界面实时显示当前温度与设定温度，升温 / 降温 / 停止一键操作。</p>
+          <ul class="spec-list">
+            <li>控温范围 0–85 ℃（设备界面标注）</li>
+            <li>双向控温：升温、降温、停止触屏直接操作</li>
+            <li>金属温控工作面，适用于样品恒温与传感器测试</li>
+          </ul>
+          <p class="ask"><a href="#contact">索取技术参数表与报价 →</a></p>
         </div>
-    </div>
+      </article>
 
-    <!-- 脚本（保留所有原功能，适配代码1的初始化逻辑） -->
-    <script src="js/jquery-3.4.1.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/parallax.min.js"></script>
-    <script src="slick/slick.min.js"></script>
-    <script src="js/tooplate-script.js"></script>
-    <script>
-    $(document).ready(function(){
-        // 初始化轮播（保留原功能）
-        $('.tm-carousel').slick({ dots:true, speed:300, slidesToShow:1 });
-        // 初始化视差效果（统一代码1标准）
-        $('.parallax-window').parallax();
-        
-        // 多语言切换逻辑（完全沿用代码1的逻辑）
-        $('.lang-btn').click(function(){
-            var lang = $(this).data('lang');
-            $('.lang-btn').removeClass('active'); 
-            $(this).addClass('active');
-            if(lang === 'en'){ 
-                $('.text-en').show(); 
-                $('.text-cn').hide(); 
-                localStorage.lang='en'; 
-            } else{ 
-                $('.text-cn').show(); 
-                $('.text-en').hide(); 
-                localStorage.lang='cn'; 
-            }
-        });
-        
-        // 页面加载时读取本地存储的语言设置（统一代码1标准）
-        if(localStorage.lang){
-            $('.lang-btn[data-lang="'+localStorage.lang+'"]').trigger('click');
-        } else {
-            $('.text-en').show();
-            $('.text-cn').hide();
-        }
-    });
-    </script>
+      <article class="product">
+        <figure class="product-fig">
+          <img src="assets/img/filter-wheel.png" alt="滤光片轮控制器与多孔位滤光轮">
+          <figcaption>滤光片轮控制系统 · 实拍</figcaption>
+        </figure>
+        <div>
+          <h3>滤光片轮控制系统</h3>
+          <p class="en-name">Filter Wheel Control System</p>
+          <p>控制器驱动多孔位滤光片轮，自动切换选通不同滤光片，实现光路波长的程序化调节。触屏控制器与轮盘分体设计，便于集成到既有光学平台。</p>
+          <ul class="spec-list">
+            <li>多孔位滤光轮，孔位数按需选型</li>
+            <li>触屏控制器，轮盘切换可编程</li>
+            <li>适配光谱测量、成像滤光等光学实验光路</li>
+          </ul>
+          <p class="ask"><a href="#contact">索取技术参数表与报价 →</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="applications">
+    <div class="wrap">
+      <p class="section-eyebrow">Applications</p>
+      <h2>应用领域</h2>
+      <div class="apps">
+        <div class="app-card">
+          <p class="no">IR-01</p>
+          <h4>红外热像仪标定</h4>
+          <p>以面源黑体为已知辐射源，对热像仪整机进行测温校准与一致性检验。</p>
+        </div>
+        <div class="app-card">
+          <p class="no">IR-02</p>
+          <h4>探测器与测温系统测试</h4>
+          <p>为红外探测器、测温模块的响应度与线性度测试提供稳定辐射基准。</p>
+        </div>
+        <div class="app-card">
+          <p class="no">OP-01</p>
+          <h4>光学与光谱实验</h4>
+          <p>滤光轮控制器配合温控台，构建波长可切换、温度可控的实验光路。</p>
+        </div>
+        <div class="app-card">
+          <p class="no">ED-01</p>
+          <h4>科研与教学</h4>
+          <p>面向高校与研究机构实验室，为红外与光学课程实验提供成套设备。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <p class="section-eyebrow">About</p>
+      <h2>关于我们</h2>
+      <div class="about-grid">
+        <div>
+          <p>天津中微自动化科技有限公司位于天津市北辰区华北创新创业产业园。公司专注光学设备方向，自研红外面源辐射黑体、加热制冷双向温控台、滤光片轮控制系统三类产品，为红外标定与光学实验提供设备与方案。</p>
+          <p>公司同时为大鹏激光设备一级代理商，可代理销售激光打标机、激光焊机、激光切割机、激光切管机等全系列激光设备。</p>
+        </div>
+        <dl class="fact-sheet">
+          <div><dt>公司</dt><dd>天津中微自动化科技有限公司</dd></div>
+          <div><dt>地址</dt><dd>天津市北辰区宜兴埠镇津围公路 15 号华北创新创业产业园 F46</dd></div>
+          <div><dt>联系人</dt><dd>崔宇</dd></div>
+          <div><dt>电话</dt><dd><a href="tel:13821447666">13821447666</a></dd></div>
+          <div><dt>邮箱</dt><dd><a href="mailto:tjzwkj@139.com">tjzwkj@139.com</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <p class="section-eyebrow">Contact</p>
+      <h2>联系我们</h2>
+      <p class="section-lede">留下您的测试需求与联系方式，我们会尽快回复技术参数与报价。</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>直接联系</h3>
+          <div class="contact-line"><span class="k">CONTACT</span><span>崔宇</span></div>
+          <div class="contact-line"><span class="k">TEL</span><span><a href="tel:13821447666">13821447666</a></span></div>
+          <div class="contact-line"><span class="k">EMAIL</span><span><a href="mailto:tjzwkj@139.com">tjzwkj@139.com</a></span></div>
+          <div class="contact-line"><span class="k">ADDRESS</span><span>天津市北辰区宜兴埠镇津围公路 15 号华北创新创业产业园 F46</span></div>
+          <div class="contact-line"><span class="k">HOURS</span><span>周一至周五 09:00–18:00</span></div>
+        </div>
+        <form class="inquiry-form" action="https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID" method="POST">
+          <h3>在线询盘</h3>
+          <p class="form-note">提交后内容将转发至公司邮箱。如表单暂未开通，请直接发邮件或致电。</p>
+          <div class="form-grid">
+            <div class="field"><label for="f-name">姓名 / NAME</label><input id="f-name" name="name" type="text" required></div>
+            <div class="field"><label for="f-email">邮箱 / EMAIL</label><input id="f-email" name="email" type="email" required></div>
+            <div class="field full"><label for="f-company">单位 / AFFILIATION</label><input id="f-company" name="company" type="text"></div>
+            <div class="field full"><label for="f-msg">需求描述 / MESSAGE</label><textarea id="f-msg" name="message" required placeholder="例如：用于热像仪标定的面源黑体，请提供参数表与报价"></textarea></div>
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn btn-primary form-submit" type="submit">发送询盘</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 天津中微自动化科技有限公司<br>Tianjin Zhongwei Automation Technology Co., Ltd. · blackbodysource.com</p>
+    <p>BLACKBODY · CALIBRATION · MEASUREMENT</p>
+  </div>
+</footer>
+
 </body>
 </html>
