@@ -237,10 +237,40 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .field input::placeholder, .field textarea::placeholder { color: var(--ink-faint); }
 .form-submit { margin-top: 16px; }
 
-/* ---------- 参数表图 ---------- */
-.spec-figure { margin-top: 20px; background: var(--bg-panel); border: 1px solid var(--line); border-radius: 4px; padding: 12px; }
-.spec-figure img { width: 100%; border-radius: 2px; display: block; }
-.spec-figure figcaption { font-family: var(--mono); font-size: 11px; color: var(--ink-faint); margin-top: 8px; letter-spacing: 0.04em; }
+/* ---------- 参数表（Word 文档风格） ---------- */
+.spec-doc {
+  margin-top: 20px; background: #f5f3ec; border: 1px solid var(--line);
+  border-radius: 4px; padding: 22px 24px; color: #1d1c1a;
+  font-size: 13.5px; line-height: 1.6;
+}
+.spec-doc .doc-title {
+  text-align: center; font-weight: 700; font-size: 15.5px;
+  color: #1d1c1a; margin-bottom: 4px; letter-spacing: 0.02em;
+}
+.spec-doc .doc-sub {
+  text-align: center; font-family: var(--mono); font-size: 11px;
+  color: #75716a; margin-bottom: 14px; letter-spacing: 0.06em;
+}
+.spec-doc table {
+  width: 100%; border-collapse: collapse; background: #fff;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+.spec-doc th, .spec-doc td {
+  border: 1px solid #b9b4a8; padding: 7px 10px; text-align: left;
+  vertical-align: middle;
+}
+.spec-doc thead th {
+  background: #e8e4d8; font-weight: 700; font-size: 12.5px;
+  letter-spacing: 0.02em;
+}
+.spec-doc td:first-child { text-align: center; width: 44px; color: #75716a; font-family: var(--mono); font-size: 12px; }
+.spec-doc .col-item { width: 30%; }
+.spec-doc .col-note { width: 24%; color: #5d5a53; }
+.spec-doc .doc-note {
+  margin-top: 10px; font-size: 12px; color: #5d5a53;
+}
+.spec-doc .doc-note b { color: #1d1c1a; }
+.spec-doc tfoot td { background: #f1eee4; font-size: 12px; color: #5d5a53; }
 
 /* ---------- 服务能力 ---------- */
 .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 34px; }
